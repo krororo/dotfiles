@@ -11,7 +11,7 @@ window-padding-y = 10
 window-padding-balance = true
 
 selection-word-chars = " \t'\"│`|:;,()[]{}<>$"
-copy-on-select = true
+copy-on-select = primary
 
 keybind = ctrl+x>3=new_split:right
 
