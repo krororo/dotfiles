@@ -1217,7 +1217,7 @@ Input after `~~' is treated as git pathspec."
    :package embark
    ("G" . gptel-menu))
   :custom
-  (gptel-model . 'claude-opus-4.8)
+  (gptel-model . 'claude-opus-5.5)
   (gptel-confirm-tool-calls . 'auto)
   `(gptel-gh-github-token-file . ,(file-name-concat my/emacs-cache-home "gptel/copilot-chat/github-token"))
   `(gptel-gh-token-file . ,(file-name-concat my/emacs-cache-home "gptel/copilot-chat/token"))
