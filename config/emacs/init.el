@@ -536,7 +536,6 @@ Input after `~~' is treated as git pathspec."
   :ensure t
   :custom
   (completion-styles . '(orderless))
-  (orderless-component-separator . #'orderless-escapable-split-on-space)
   (completion-category-defaults . nil)
   (completion-category-overrides . '((file (styles . (partial-completion))))))
 
