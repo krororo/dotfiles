@@ -2,9 +2,9 @@
 
 set -e
 
-mitamae_version="2.0.6"
-mitamae_linux_sha256="2713df1260984cdf96297a51d01cb3bbf55cd41ad57375da40ef5e0598809f55"
-mitamae_darwin_sha256="a00a5b582a35dfe7706d28abac7bb52e3ed80a6ddb6dae673836498b0ae49e01"
+mitamae_version="2.0.7"
+mitamae_linux_sha256="c35b90de65034e4c2f0d74544ea9a7fd8f6b6450ec913d2b83e41627a1d52386"
+mitamae_darwin_sha256="e0090791005d9dbb0f7e45e6d3d522a5fbce718b4b98820c9446576531b5202f"
 
 mitamae_cache="mitamae-${mitamae_version}"
 if ! [ -f "bin/${mitamae_cache}" ]; then
