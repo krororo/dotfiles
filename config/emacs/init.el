@@ -363,35 +363,6 @@
         '(:eval (format my/mode-line-format
                         (+ (count-lines (point-max) (point-min)) 1)))))
 
-(leaf mozc
-  ;; :if (executable-find "mozc_emacs_helper")
-  :disabled t
-  :init
-  (leaf popup :ensure t)
-  :require mozc-popup
-  :preface
-  (defun my/mozc-handle-event (event)
-    "Intercept keys muhenkan and zenkaku-hankaku, before passing keys
-to mozc-server (which the function mozc-handle-event does), to
-properly disable mozc-mode."
-    (when (member event (list 'zenkaku-hankaku 'muhenkan))
-      (mozc-clean-up-session)
-      (toggle-input-method)
-      t))
-  :bind
-  ("<zenkaku-hankaku>" . toggle-input-method)
-  ("<henkan>" . (lambda () (interactive)
-                  (when (null current-input-method) (toggle-input-method))))
-  ("<muhenkan>" . (lambda () (interactive) (deactivate-input-method)))
-  :hook
-  (input-method-activate-hook . (lambda () (set-cursor-color "green")))
-  (input-method-deactivate-hook . (lambda () (set-cursor-color "red")))
-  :advice
-  (:before-until mozc-handle-event my/mozc-handle-event)
-  :custom
-  (default-input-method . "japanese-mozc")
-  (mozc-candidate-style . 'popup))
-
 (leaf recentf
   :preface
   (defun my/recentf-inhibit-message:around (orig-func &rest args)

@@ -3,7 +3,6 @@ if node[:platform] == 'darwin'
   cask "emacs-plus-app"
 else
   package 'emacs'
-  package "emacs-mozc"
 
   # for compile vterm
   package "cmake"
