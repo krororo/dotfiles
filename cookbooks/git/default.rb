@@ -10,7 +10,7 @@ if node[:platform] == 'darwin'
   package "k1LoW/tap/git-wt"
 else
   github_release 'git-delta' do
-    v = '0.18.2'
+    v = "0.26.3"
     repository 'dandavison/delta'
     version v
     filename "git-delta_#{v}_amd64.deb"
